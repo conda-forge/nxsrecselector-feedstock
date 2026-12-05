@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.16.1"
+  version: "4.17.0"
 
 package:
   name: nxsrecselector
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/nexdatas/nxsrecselector/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e3096354b9c4c7e3602de9fcbb073851abb04ff5980599d1f5829ca642e07b09
+  sha256: bb85113bf0f22a33faddbae126c9e796ebeefe928ce1d58b84edafcae0c0cebb
 
 build:
   noarch: python
